@@ -29,6 +29,8 @@ print(df)
 
 # Subject-wise average
 print("\nSubject-wise average:")
+# Display highest average score
+print("\nHighest Average Score:", df["Average"].max())
 print(df[subjects].mean())
 
 # Find topper
