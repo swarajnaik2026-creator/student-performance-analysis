@@ -1,8 +1,17 @@
-# Student Performance Analysis
+# Project Notes
 
-This project analyzes student performance using Python and Pandas.
+## Objective
+To analyze student performance using Python and Pandas.
 
-## Objectives
-- Analyze student marks.
-- Calculate average scores.
-- Visualize student performance using charts.
+## Dataset
+The dataset contains student names, subject marks and average scores.
+
+## Tools Used
+- Python
+- Pandas
+- Matplotlib
+- GitHub
+- Google Colab
+
+## Result
+Successfully analyzed student marks and calculated average scores.
